@@ -2,9 +2,9 @@
 document_id: "university_geology_de:_index"
 series_id: "university_geology_de:_index"
 series_part: 2
-document_version: "1.0.2"
+document_version: "1.0.3"
 created: "2026-11-27"
-updated: "2026-12-03"
+updated: "2026-12-04"
 title: "Kursübersicht – Universität · Geologie"
 author: "Stephan Kühn"
 document_type: "Kursübersicht"
@@ -25,7 +25,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 Dieser kompakte Selbstlernkurs behandelt geologische Materialien, Prozesse, Zeit, Strukturen und Daten. Er orientiert sich an geowissenschaftlichen Bachelor-Curricula und ergänzt diese um ausgewählte quantitative Vertiefungen bis zum Masterniveau. Er ersetzt keine Labor- oder Geländepraxis und vergibt keine ECTS. Voraussetzungen: Schulmathematik, Grundkenntnisse der Physik und Chemie; idealerweise grundlegende Statistik. Alle Rechnungen und Kartierungsfälle sind synthetische Lernmodelle.
 
-Der Kurs enthält 9 Module und 27 Lektionen, jeweils mit Beispiel, zwei Selbstkontrollaufgaben und einer Lehrgrafik. Zielgruppe sind Studieninteressierte und selbstständig Lernende am Beginn eines geowissenschaftlichen Studiums sowie Lernende in der fachlichen Vertiefung. Lernziel: Gesteine und Erdprozesse erklären, Modellrechnungen durchführen und geologische Beobachtungen zu einer prüfbaren Rekonstruktion verbinden.
+Der Kurs enthält 11 Module und 33 Lektionen, jeweils mit Beispiel, zwei Selbstkontrollaufgaben und einer Lehrgrafik. Zielgruppe sind Studieninteressierte und selbstständig Lernende am Beginn eines geowissenschaftlichen Studiums sowie Lernende in der fachlichen Vertiefung. Lernziel: Gesteine und Erdprozesse erklären, Modellrechnungen durchführen und geologische Beobachtungen zu einer prüfbaren Rekonstruktion verbinden.
 
 **Einführung:** [Geologie](10-Introduction.md).
 
@@ -118,6 +118,26 @@ Vertiefung nach M1–M8: Scheinbares Einfallen und Schnittgeometrie, Pumpversuch
 - [M9-L2 – Pumpversuche und Aquiferparameter](30-M09-L02.md)
 
 - [M9-L3 – Effektive Spannung und Hangstabilität](30-M09-L03.md)
+
+## M10 – Angewandte Geophysik und Fernerkundung {#S11}
+
+Wahlvertiefung: Geoelektrik und scheinbarer Widerstand, Georadar und Laufzeitinterpretation, Spektrale Fernerkundung und Bodenvalidierung.
+
+- [M10-L1 – Geoelektrik und scheinbarer Widerstand](30-M10-L01.md)
+
+- [M10-L2 – Georadar und Laufzeitinterpretation](30-M10-L02.md)
+
+- [M10-L3 – Spektrale Fernerkundung und Bodenvalidierung](30-M10-L03.md)
+
+## M11 – Hydrogeologische und geochemische Modelle {#S12}
+
+Wahlvertiefung: Grundwassermodelle und Randbedingungen, Wasserchemie und Mineralsättigung, Reaktiver Stofftransport und Modellprüfung.
+
+- [M11-L1 – Grundwassermodelle und Randbedingungen](30-M11-L01.md)
+
+- [M11-L2 – Wasserchemie und Mineralsättigung](30-M11-L02.md)
+
+- [M11-L3 – Reaktiver Stofftransport und Modellprüfung](30-M11-L03.md)
 
 ## Begleitmaterial {#S9}
 

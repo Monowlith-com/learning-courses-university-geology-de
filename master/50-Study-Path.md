@@ -1,10 +1,10 @@
 ---
 document_id: "university_geology_de:studienweg"
 series_id: "university_geology_de:_index"
-series_part: 30
-document_version: "1.0.2"
+series_part: 36
+document_version: "1.0.3"
 created: "2026-11-27"
-updated: "2026-12-03"
+updated: "2026-12-04"
 title: "Studienweg"
 author: "Stephan Kühn"
 document_type: "Studienweg"
@@ -37,5 +37,10 @@ Bearbeite M1–M2 als Grundlage, anschließend M3–M4 und M5–M6. M7 setzt die
 - [Quantitative Gelände- und Untergrundmethoden](30-M09-L01.md)
 
 Nach M8 folgen quantitative Vertiefungen, die für den Bachelor-Grundlagenweg optional sind. M9-L2 ist Kernstoff des hier angebotenen Master-Vertiefungswegs; M9-L3 ist Wahlstoff. M9-L1 dient als Übergang: wiederhole Trigonometrie und Winkelkonventionen. M9-L2 ist ein grundlegendes Modell auf fortgeschrittenem Niveau; prüfe Logarithmen, Einheiten und Darcy-Fluss. M9-L3 vertieft Ingenieurgeologie; wiederhole Kräftezerlegung und effektive Spannung. Erstelle abschließend für jede Rechnung eine Tabelle aus Eingangsdaten, Annahmen, Ergebnis, Sensitivität und zusätzlichem Messbedarf. Betreute Gelände- und Laborarbeit sowie numerische Modellierung bleiben für ein Hochschulstudium erforderlich.
+
+Nach M9 ergänzen zwei freiwillige Wahlvertiefungen die quantitativen Gelände- und Untergrundmethoden: angewandte Geophysik und Fernerkundung sowie hydrogeologische und geochemische Modelle. Bearbeite die erste Lektion jedes Moduls als Einstieg; dokumentiere Modellannahmen und Grenzen der synthetischen Beispiele.
+
+- [M10 – Angewandte Geophysik und Fernerkundung](30-M10-L01.md)
+- [M11 – Hydrogeologische und geochemische Modelle](30-M11-L01.md)
 
 [Quellenverzeichnis](60-Sources.md)

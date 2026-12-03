@@ -1,10 +1,10 @@
 ---
 document_id: "university_geology_de:quellenverzeichnis"
 series_id: "university_geology_de:_index"
-series_part: 31
-document_version: "1.0.2"
+series_part: 37
+document_version: "1.0.3"
 created: "2026-11-27"
-updated: "2026-12-03"
+updated: "2026-12-04"
 title: "Quellenverzeichnis"
 author: "Stephan Kühn"
 document_type: "Quellenverzeichnis"
@@ -69,3 +69,12 @@ license: "CC BY-NC-SA 4.0 International"
 - [Halford, K. J.; Weight, W. D.; Schreiber, R. P. (2006) – Interpretation of transmissivity estimates from single-well pumping aquifer tests](https://www.usgs.gov/publications/interpretation-transmissivity-estimates-single-well-pumping-aquifer-tests) · Fachbezug: [M9-L2](30-M09-L02.md) · Zuletzt abgerufen: 2026-12-03
 - [Harp, E. L.; Reid, M. E.; Michael, J. A. (2004) – Hazard Analysis of Landslides Triggered by Typhoon Chata’an, USGS OFR 2004-1348](https://pubs.usgs.gov/of/2004/1348/ofr20041348_pamphlet_Revision.pdf) · Fachbezug: [M9-L3](30-M09-L03.md) · Zuletzt abgerufen: 2026-12-03
 - [Lu, N.; Godt, J. W. (2008) – Infinite slope stability under steady unsaturated seepage conditions](https://www.usgs.gov/publications/infinite-slope-stability-under-steady-unsaturated-seepage-conditions) · Fachbezug: [M9-L3](30-M09-L03.md) · Zuletzt abgerufen: 2026-12-03
+
+## Quellen der zusätzlichen Vertiefungsmodule {#advanced-sources}
+
+- [US EPA – Electrical Resistivity](https://www.epa.gov/environmental-geophysics/electrical-resistivity) · [M10-L1](30-M10-L01.md) · Basic Concept; vier Elektroden und scheinbarer Widerstand · Zuletzt abgerufen: 2026-12-03
+- [US EPA – Ground Penetrating Radar (GPR)](https://www.epa.gov/environmental-geophysics/ground-penetrating-radar-gpr) · [M10-L2](30-M10-L02.md) · Basic Concept; Reflexion, Laufzeit und elektrische Eigenschaften · Zuletzt abgerufen: 2026-12-03
+- [NASA Earth Observatory – Remote Sensing](https://science.nasa.gov/earth/earth-observatory/remote-sensing/) · [M10-L3](30-M10-L03.md) · Spectral Signatures und Remote Sensing Methods; Spektralkanäle und Darstellung · Zuletzt abgerufen: 2026-12-03
+- [USGS – ModelMuse Help: Boundary Conditions](https://water.usgs.gov/nrp/gwsoftware/ModelMuse/Help/boundary_conditions5.html) · [M11-L1](30-M11-L01.md) · Drei Randbedingungstypen, Zufluss und Entnahme · Zuletzt abgerufen: 2026-12-03
+- [USGS – PHREEQC Version 3: Introduction](https://water.usgs.gov/water-resources/software/PHREEQC/documentation/phreeqc3-html/phreeqc3-2.htm) · [M11-L2](30-M11-L02.md) · Capabilities of PHREEQC Version 3; Aktivitäten und Sättigungsindizes · Zuletzt abgerufen: 2026-12-03
+- [USGS – PHREEQC Version 3: Description and Examples](https://pubs.usgs.gov/tm/06/a43/) · [M11-L3](30-M11-L03.md) · Abstract; Transport, Gleichgewicht und kinetische Reaktionen · Zuletzt abgerufen: 2026-12-03
