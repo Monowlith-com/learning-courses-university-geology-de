@@ -1,10 +1,10 @@
 ---
 document_id: "university_geology_de:studienweg"
 series_id: "university_geology_de:_index"
-series_part: 27
-document_version: "1.0.1"
+series_part: 30
+document_version: "1.0.2"
 created: "2026-11-27"
-updated: "2026-12-02"
+updated: "2026-12-03"
 title: "Studienweg"
 author: "Stephan Kühn"
 document_type: "Studienweg"
@@ -33,5 +33,9 @@ Bearbeite M1–M2 als Grundlage, anschließend M3–M4 und M5–M6. M7 setzt die
 - [Strukturgeologie und Tektonik](30-M06-L01.md)
 - [Angewandte Geologie](30-M07-L01.md)
 - [Kartierung, Daten und Forschungsprojekt](30-M08-L01.md)
+
+- [Quantitative Gelände- und Untergrundmethoden](30-M09-L01.md)
+
+Nach M8 folgen quantitative Vertiefungen, die für den Bachelor-Grundlagenweg optional sind. M9-L2 ist Kernstoff des hier angebotenen Master-Vertiefungswegs; M9-L3 ist Wahlstoff. M9-L1 dient als Übergang: wiederhole Trigonometrie und Winkelkonventionen. M9-L2 ist ein grundlegendes Modell auf fortgeschrittenem Niveau; prüfe Logarithmen, Einheiten und Darcy-Fluss. M9-L3 vertieft Ingenieurgeologie; wiederhole Kräftezerlegung und effektive Spannung. Erstelle abschließend für jede Rechnung eine Tabelle aus Eingangsdaten, Annahmen, Ergebnis, Sensitivität und zusätzlichem Messbedarf. Betreute Gelände- und Laborarbeit sowie numerische Modellierung bleiben für ein Hochschulstudium erforderlich.
 
 [Quellenverzeichnis](60-Sources.md)

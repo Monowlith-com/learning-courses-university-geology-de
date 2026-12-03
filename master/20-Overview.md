@@ -2,9 +2,9 @@
 document_id: "university_geology_de:_index"
 series_id: "university_geology_de:_index"
 series_part: 2
-document_version: "1.0.1"
+document_version: "1.0.2"
 created: "2026-11-27"
-updated: "2026-12-02"
+updated: "2026-12-03"
 title: "Kursübersicht – Universität · Geologie"
 author: "Stephan Kühn"
 document_type: "Kursübersicht"
@@ -23,9 +23,9 @@ license: "CC BY-NC-SA 4.0 International"
 
 # Kursübersicht – Universität · Geologie {#kurseinstieg}
 
-Dieser kompakte Selbstlernkurs behandelt geologische Materialien, Prozesse, Zeit, Strukturen und Daten. Er orientiert sich an geowissenschaftlichen Bachelor-Curricula. Er ersetzt keine Labor- oder Geländepraxis und vergibt keine ECTS. Voraussetzungen: Schulmathematik, Grundkenntnisse der Physik und Chemie; idealerweise grundlegende Statistik. Alle Rechnungen und Kartierungsfälle sind synthetische Lernmodelle.
+Dieser kompakte Selbstlernkurs behandelt geologische Materialien, Prozesse, Zeit, Strukturen und Daten. Er orientiert sich an geowissenschaftlichen Bachelor-Curricula und ergänzt diese um ausgewählte quantitative Vertiefungen bis zum Masterniveau. Er ersetzt keine Labor- oder Geländepraxis und vergibt keine ECTS. Voraussetzungen: Schulmathematik, Grundkenntnisse der Physik und Chemie; idealerweise grundlegende Statistik. Alle Rechnungen und Kartierungsfälle sind synthetische Lernmodelle.
 
-Der Kurs enthält 8 Module und 24 Lektionen, jeweils mit Beispiel, zwei Selbstkontrollaufgaben und einer Lehrgrafik. Zielgruppe sind Studieninteressierte und selbstständig Lernende am Beginn eines geowissenschaftlichen Studiums. Lernziel: Gesteine und Erdprozesse erklären, Modellrechnungen durchführen und geologische Beobachtungen zu einer prüfbaren Rekonstruktion verbinden.
+Der Kurs enthält 9 Module und 27 Lektionen, jeweils mit Beispiel, zwei Selbstkontrollaufgaben und einer Lehrgrafik. Zielgruppe sind Studieninteressierte und selbstständig Lernende am Beginn eines geowissenschaftlichen Studiums sowie Lernende in der fachlichen Vertiefung. Lernziel: Gesteine und Erdprozesse erklären, Modellrechnungen durchführen und geologische Beobachtungen zu einer prüfbaren Rekonstruktion verbinden.
 
 **Einführung:** [Geologie](10-Introduction.md).
 
@@ -108,6 +108,16 @@ Schwerpunkte: Geologische Karten und Profile, GIS, Datenqualität und Unsicherhe
 - [M8-L2 – GIS, Datenqualität und Unsicherheit](30-M08-L02.md)
 
 - [M8-L3 – Integratives geologisches Forschungsprojekt](30-M08-L03.md)
+
+## M9 – Quantitative Gelände- und Untergrundmethoden {#S10}
+
+Vertiefung nach M1–M8: Scheinbares Einfallen und Schnittgeometrie, Pumpversuche und Aquiferparameter, Effektive Spannung und Hangstabilität.
+
+- [M9-L1 – Scheinbares Einfallen und Schnittgeometrie](30-M09-L01.md)
+
+- [M9-L2 – Pumpversuche und Aquiferparameter](30-M09-L02.md)
+
+- [M9-L3 – Effektive Spannung und Hangstabilität](30-M09-L03.md)
 
 ## Begleitmaterial {#S9}
 
