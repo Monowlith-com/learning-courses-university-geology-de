@@ -2,7 +2,7 @@
 document_id: "university_geology_de:_index"
 series_id: "university_geology_de:_index"
 series_part: 2
-document_version: "1.0.3"
+document_version: "1.0.4"
 created: "2026-11-27"
 updated: "2026-12-04"
 title: "Kursübersicht – Universität · Geologie"
@@ -25,7 +25,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 Dieser kompakte Selbstlernkurs behandelt geologische Materialien, Prozesse, Zeit, Strukturen und Daten. Er orientiert sich an geowissenschaftlichen Bachelor-Curricula und ergänzt diese um ausgewählte quantitative Vertiefungen bis zum Masterniveau. Er ersetzt keine Labor- oder Geländepraxis und vergibt keine ECTS. Voraussetzungen: Schulmathematik, Grundkenntnisse der Physik und Chemie; idealerweise grundlegende Statistik. Alle Rechnungen und Kartierungsfälle sind synthetische Lernmodelle.
 
-Der Kurs enthält 11 Module und 33 Lektionen, jeweils mit Beispiel, zwei Selbstkontrollaufgaben und einer Lehrgrafik. Zielgruppe sind Studieninteressierte und selbstständig Lernende am Beginn eines geowissenschaftlichen Studiums sowie Lernende in der fachlichen Vertiefung. Lernziel: Gesteine und Erdprozesse erklären, Modellrechnungen durchführen und geologische Beobachtungen zu einer prüfbaren Rekonstruktion verbinden.
+Der Kurs enthält 15 Module und 45 Lektionen mit Beispielen und Selbstkontrollaufgaben; die 33 Bestandslektionen enthalten Lehrgrafiken. Zielgruppe sind Studieninteressierte und selbstständig Lernende am Beginn eines geowissenschaftlichen Studiums sowie Lernende in der fachlichen Vertiefung. Lernziel: Gesteine und Erdprozesse erklären, Modellrechnungen durchführen und geologische Beobachtungen zu einer prüfbaren Rekonstruktion verbinden.
 
 **Einführung:** [Geologie](10-Introduction.md).
 
@@ -138,6 +138,38 @@ Wahlvertiefung: Grundwassermodelle und Randbedingungen, Wasserchemie und Mineral
 - [M11-L2 – Wasserchemie und Mineralsättigung](30-M11-L02.md)
 
 - [M11-L3 – Reaktiver Stofftransport und Modellprüfung](30-M11-L03.md)
+
+## M12 – Geländemethoden {#S13}
+
+**Niveau:** Bachelor · Wahlpflicht
+
+- [M12-L1 – Aufschlussbeschreibung](30-M12-L01.md)
+- [M12-L2 – Strukturmessungen](30-M12-L02.md)
+- [M12-L3 – Geländebuch und Probenplan](30-M12-L03.md)
+
+## M13 – Regionale Geologie {#S14}
+
+**Niveau:** Bachelor · Wahlpflicht
+
+- [M13-L1 – Regionale Einheiten](30-M13-L01.md)
+- [M13-L2 – Geologische Kartenkorrelation](30-M13-L02.md)
+- [M13-L3 – Becken- und Gebirgsentwicklung](30-M13-L03.md)
+
+## M14 – Quantitative Geowissenschaften {#S15}
+
+**Niveau:** Bachelor–Master · Brücke
+
+- [M14-L1 – Fehlerfortpflanzung](30-M14-L01.md)
+- [M14-L2 – Inverse Modelle](30-M14-L02.md)
+- [M14-L3 – Numerische Diskretisierung](30-M14-L03.md)
+
+## M15 – Geothermie {#S16}
+
+**Niveau:** Master · Wahlpflicht
+
+- [M15-L1 – Wärmetransport](30-M15-L01.md)
+- [M15-L2 – Reservoircharakterisierung](30-M15-L02.md)
+- [M15-L3 – Nachhaltige Wärmeentnahme](30-M15-L03.md)
 
 ## Begleitmaterial {#S9}
 

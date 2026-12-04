@@ -1,8 +1,8 @@
 ---
 document_id: "university_geology_de:quellenverzeichnis"
 series_id: "university_geology_de:_index"
-series_part: 37
-document_version: "1.0.3"
+series_part: 49
+document_version: "1.0.4"
 created: "2026-11-27"
 updated: "2026-12-04"
 title: "Quellenverzeichnis"
@@ -78,3 +78,43 @@ license: "CC BY-NC-SA 4.0 International"
 - [USGS – ModelMuse Help: Boundary Conditions](https://water.usgs.gov/nrp/gwsoftware/ModelMuse/Help/boundary_conditions5.html) · [M11-L1](30-M11-L01.md) · Drei Randbedingungstypen, Zufluss und Entnahme · Zuletzt abgerufen: 2026-12-03
 - [USGS – PHREEQC Version 3: Introduction](https://water.usgs.gov/water-resources/software/PHREEQC/documentation/phreeqc3-html/phreeqc3-2.htm) · [M11-L2](30-M11-L02.md) · Capabilities of PHREEQC Version 3; Aktivitäten und Sättigungsindizes · Zuletzt abgerufen: 2026-12-03
 - [USGS – PHREEQC Version 3: Description and Examples](https://pubs.usgs.gov/tm/06/a43/) · [M11-L3](30-M11-L03.md) · Abstract; Transport, Gleichgewicht und kinetische Reaktionen · Zuletzt abgerufen: 2026-12-03
+
+## Curriculare Bezüge der Erweiterung {#S3}
+
+- [TU Bergakademie Freiberg – Lehre, Exogene Geologie und Sedimentologie](https://tu-freiberg.de/fakultaet3/geo/sedi/lehre) · Curriculare Orientierung; Erklärungen und Aufgaben eigenständig erstellt · Zuletzt abgerufen: 2026-12-04 · [M12-L01](30-M12-L01.md), [M12-L02](30-M12-L02.md), [M12-L03](30-M12-L03.md)
+
+- [Georg-August-Universität Göttingen – B.Geo.110 Regionale Geologie (Modulverzeichnis V14-WiSe26/27, nicht-amtliche Fassung, S. 37)](https://www.uni-goettingen.de/de/document/download/c30f3796781a17bf8f90801699a2f60a.pdf/MT_Bachelor_Studiengang_Geowissenschaften_32334_14_de-1.pdf#page=37) · Curriculare Orientierung; Erklärungen und Aufgaben eigenständig erstellt · Zuletzt abgerufen: 2026-12-04 · [M13-L01](30-M13-L01.md), [M13-L02](30-M13-L02.md), [M13-L03](30-M13-L03.md)
+
+- [TU Bergakademie Freiberg – Open Science: Inverse Problems in Geophysics](https://tu-freiberg.de/fakultaet3/geophysik/ag-elektromagnetik-und-potentialverfahren/open-science) · Curriculare Orientierung (keine Einzelbelege für alle Fachaussagen); Beispiele und Aufgaben eigenständig erstellt · Zuletzt abgerufen: 2026-12-04 · [M14-L01](30-M14-L01.md), [M14-L02](30-M14-L02.md), [M14-L03](30-M14-L03.md)
+
+- [TU Bergakademie Freiberg – Master Geothermie](https://tu-freiberg.de/studium/master-geothermie) · Curriculare Orientierung; Fachtexte und Aufgaben eigenständig, Einzelbelege noch zu prüfen · Zuletzt abgerufen: 2026-12-04 · [M15-L01](30-M15-L01.md), [M15-L02](30-M15-L02.md), [M15-L03](30-M15-L03.md)
+
+## Fachbelege zur Erweiterung {#S4}
+
+- [USGS – Geologic Framework Mapping](https://www.usgs.gov/special-topics/earth-mri/geologic-framework-mapping) · Messungen an sichtbaren Gesteinen als Grundlage geologischer Karteninterpretation · Zuletzt abgerufen: 2026-12-04 · [M12-L01](30-M12-L01.md), [M13-L02](30-M13-L02.md)
+
+- [USGS – Modernizing geologic mapping in Yellowstone: The role of geodatabases in the field](https://www.usgs.gov/observatories/yvo/news/modernizing-geologic-mapping-yellowstone-role-geodatabases-field) · Absätze zu Felddaten: Koordinaten, Zeit, Beschreibung und Probenkennungen · Zuletzt abgerufen: 2026-12-04 · [M12-L01](30-M12-L01.md), [M12-L03](30-M12-L03.md)
+
+- [Penn State – Strike and Dip](https://sites.psu.edu/virtualfieldtrips/strike-and-dip/) · Abschnitt Strike and Dip: Orientierungsdaten für geologische Karten · Zuletzt abgerufen: 2026-12-04 · [M12-L02](30-M12-L02.md)
+
+- [MIT OpenCourseWare – Field Geology I, Lab Exercise 1](https://ocw.mit.edu/courses/12-114-field-geology-i-fall-2005/a391b59f5ccbdd60df56b2ea5abe198e_2005_lab01.pdf#page=3) · S. 3, Planar Data: Streichrichtung, Einfallen und Rechtshandregel; PDF-Text · Zuletzt abgerufen: 2026-12-04 · [M12-L02](30-M12-L02.md)
+
+- [Sächsisches Landesamt für Umwelt, Landwirtschaft und Geologie – Die variszische Gebirgsbildung: ein Überblick](https://www.geologie.sachsen.de/die-variszische-gebirgsbildung-ein-ueberblick-29231.html) · Abschnitte zur Verbreitung der Varisziden und jüngeren alpinen Überprägung · Zuletzt abgerufen: 2026-12-04 · [M13-L01](30-M13-L01.md)
+
+- [BGR – Geologische Karte Deutschland 1:2.750.000 (GK2750)](https://services.bgr.de/arcgis/rest/services/geologie/gk2750/MapServer) · Dienstbeschreibung: Maßstab, altersdifferenzierte Einheiten und tektonische Elemente · Zuletzt abgerufen: 2026-12-04 · [M13-L01](30-M13-L01.md), [M13-L02](30-M13-L02.md)
+
+- [University of Oregon, R. Dorsey – Sedimentary Basins and Plate Tectonics: Overview](https://pages.uoregon.edu/rdorsey/BasinAnalysis/ClassHandouts/1.%20SedBasinsOverview.pdf#page=1) · S. 1, Tabelle: Dehnung, Riftbecken, tektonische Last und Flexur; PDF-Text · Zuletzt abgerufen: 2026-12-04 · [M13-L03](30-M13-L03.md)
+
+- [NIST – TN 1297, Appendix A: Law of Propagation of Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty) · A.3, Gl. A-3: lineare Fehlerfortpflanzung und Kovarianz · Zuletzt abgerufen: 2026-12-04 · [M14-L01](30-M14-L01.md)
+
+- [University of British Columbia – Inversion process](https://www.eoas.ubc.ca/courses/eosc350/content/tutorials/invn-concepts/how.htm) · Abschnitt zur Nicht-Eindeutigkeit: alternative Untergrundmodelle und Vorinformation · Zuletzt abgerufen: 2026-12-04 · [M14-L02](30-M14-L02.md)
+
+- [Brown University – Mathematica Tutorial, Part 2.6: Numerical Heat](https://www.cfm.brown.edu/people/dobrush/am34/Mathematica/ch6/nheat.html) · Forward-difference stencil: Stabilitätsgrenze r ≤ 1/2 · Zuletzt abgerufen: 2026-12-04 · [M14-L03](30-M14-L03.md)
+
+- [Bundesverband Geothermie – Wärmetransport](https://www.geothermie.de/bibliothek/lexikon-der-geothermie/w/waermetransport) · Bedeutung in der Geothermie: Leitung und fluidgebundener Wärmetransport · Zuletzt abgerufen: 2026-12-04 · [M15-L01](30-M15-L01.md)
+
+- [Penn State – CE 574: Reactive Transport in Porous Media](https://courses.ems.psu.edu/ce574/book/export/html/2) · § 6.2, Gl. 2–6: Darcy-Fluss, Permeabilität, Viskosität und Druckgradient · Zuletzt abgerufen: 2026-12-04 · [M15-L02](30-M15-L02.md)
+
+- [Taron, Ingebritsen, Hickman und Williams (2017) – Dynamics of permeability evolution in stimulated geothermal reservoirs](https://www.usgs.gov/publications/dynamics-permeability-evolution-stimulated-geothermal-reservoirs) · USGS-Publikationsabstract: zeitlich veränderliche Permeabilität und Reservoirreaktion; kein Volltext · Zuletzt abgerufen: 2026-12-04 · [M15-L02](30-M15-L02.md), [M15-L03](30-M15-L03.md)
+
+- [U.S. Department of Energy – Geothermal FAQs](https://www.energy.gov/hgeo/geothermal/geothermal-faqs) · Frage zur Nachhaltigkeit: Druck- und Produktionsrückgang, Reinjektion · Zuletzt abgerufen: 2026-12-04 · [M15-L03](30-M15-L03.md)

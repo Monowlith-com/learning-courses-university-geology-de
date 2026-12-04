@@ -1,8 +1,8 @@
 ---
 document_id: "university_geology_de:studienweg"
 series_id: "university_geology_de:_index"
-series_part: 36
-document_version: "1.0.3"
+series_part: 48
+document_version: "1.0.4"
 created: "2026-11-27"
 updated: "2026-12-04"
 title: "Studienweg"
@@ -44,3 +44,12 @@ Nach M9 ergänzen zwei freiwillige Wahlvertiefungen die quantitativen Gelände- 
 - [M11 – Hydrogeologische und geochemische Modelle](30-M11-L01.md)
 
 [Quellenverzeichnis](60-Sources.md)
+
+## Erweiterte Wahl- und Brückenprofile {#S1}
+
+M12 nach M8/M9, M13 nach M5/M6 und M12; M14 nach M9, M15 nach M7/M11/M14. Gelände- und Laborpraxis bleiben betreuungsbedürftig.
+
+- [M12 – Geländemethoden](30-M12-L01.md) · Bachelor · Wahlpflicht
+- [M13 – Regionale Geologie](30-M13-L01.md) · Bachelor · Wahlpflicht
+- [M14 – Quantitative Geowissenschaften](30-M14-L01.md) · Bachelor–Master · Brücke
+- [M15 – Geothermie](30-M15-L01.md) · Master · Wahlpflicht
